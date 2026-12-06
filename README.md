@@ -2,7 +2,7 @@
 
 > **Back up everything you've already paid for.** Fanripper is a browser extension for **Chrome, Brave and Edge** — and an **app for iPhone & Android** — that saves photos, videos, DM media and **DRM-protected / encrypted** clips from the **OnlyFans**, **Fansly**, **JustForFans**, **privacy.com.br**, **Fanfix**, **Patreon**, **FansOne**, **PDing**, **Passes** and **ManyVids** creators you subscribe to — whole profiles, direct messages and the Vault — decrypted and processed **on your own device**. No password needed, and files save straight to your device.
 
-![Version](https://img.shields.io/badge/version-0.1.82-FF5A5F)
+![Version](https://img.shields.io/badge/version-0.1.83-FF5A5F)
 ![Browsers](https://img.shields.io/badge/Chrome%20·%20Brave%20·%20Edge-supported-2b2b2b)
 ![Phones](https://img.shields.io/badge/iPhone%20·%20Android-app-2b2b2b)
 ![Sites](https://img.shields.io/badge/sites-10%20supported-2b2b2b)
